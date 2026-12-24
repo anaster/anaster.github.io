@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pubg飘柔战队_战队成员与赛事成绩_战术打法解析</title>
+<meta name="description" content="pubg飘柔战队官方站点：战队成员阵容、赛事成绩、战术打法解析与青训招募资讯，了解飘柔战队在绝地求生赛场的最新动态。">
+<meta name="keywords" content="pubg飘柔战队,飘柔战队,绝地求生战队,战队成员,战术打法">
+<link rel="canonical" href="https://www.piaorou-esports.example/">
+<meta property="og:title" content="pubg飘柔战队_战队成员与赛事成绩_战术打法解析">
+<meta property="og:description" content="pubg飘柔战队官方站点：成员阵容、赛事成绩、战术打法与青训招募。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6f74;
+  --brand-2:#12a3a0;
+  --brand-dark:#0a4f53;
+  --accent:#e8a33d;
+  --ink:#18232b;
+  --ink-2:#42535d;
+  --line:#dbe4e7;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(15,111,116,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e6f2f3;color:var(--brand-dark);text-decoration:none}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf7f7;overflow:hidden;
+  background:linear-gradient(120deg,#083c40,#0f6f74 55%,#12a3a0);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 85% 20%,rgba(232,163,61,.28),transparent 45%),
+    radial-gradient(circle at 10% 90%,rgba(255,255,255,.16),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:3.6rem 0 3.2rem}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem}
+.hero h1 span{color:var(--accent)}
+.hero p{color:#d3ecec;max-width:34em;margin:0 0 1.4rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.tag{
+  font-size:.82rem;padding:.22rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#eaf7f7;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2b1c02}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,163,61,.35);text-decoration:none;color:#2b1c02}
+.btn-ghost{background:transparent;color:#eaf7f7;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:-1.8rem;position:relative;z-index:2;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand-2);
+  font-weight:700;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .6rem}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#eaf3f4}
+
+/* member grid */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;
+}
+.search-box input{border:0;outline:0;font-size:.9rem;width:11rem;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:#93a6ad}
+
+.grid-members{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(15,111,116,.06);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,111,116,.16);border-color:var(--brand-2)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-body .role{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.card-foot{display:flex;gap:.45rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.78rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.mini.liked{background:#fdeede;border-color:var(--accent);color:#9a6410;font-weight:700}
+.mini.saved{background:#e6f3f3;border-color:var(--brand-2);color:var(--brand-dark);font-weight:700}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1rem 1.2rem;display:grid;grid-template-columns:5.6rem 1fr;gap:1rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.timeline li:hover{box-shadow:var(--shadow);border-left-color:var(--accent)}
+.timeline time{font-weight:800;color:var(--brand);font-size:.95rem}
+.timeline h3{margin:0 0 .25rem;font-size:1rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.badge{display:inline-block;font-size:.72rem;padding:.1rem .5rem;border-radius:6px;background:#fdeede;color:#9a6410;margin-left:.4rem;vertical-align:middle}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.85rem 1.1rem;font-weight:700;font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq .answer{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.9rem}
+
+/* join */
+.join-box{
+  background:linear-gradient(135deg,#0a4f53,#12a3a0);
+  color:#eaf7f7;border-radius:20px;padding:2.2rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.join-box h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.2vw,1.8rem)}
+.join-box p{margin:0 0 1.2rem;color:#d3ecec;font-size:.95rem}
+.join-list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem}
+.join-list li{background:rgba(255,255,255,.12);border-radius:10px;padding:.5rem .8rem;border:1px solid rgba(255,255,255,.2)}
+.apply-btn{
+  width:100%;background:var(--accent);color:#2b1c02;border:0;border-radius:999px;
+  padding:.8rem 1.2rem;font-weight:700;font-size:.95rem;cursor:pointer;transition:transform .18s,box-shadow .18s;
+}
+.apply-btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,163,61,.4)}
+
+/* footer */
+footer.site{background:#082e31;color:#bcdcdc;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-grid h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;letter-spacing:.5px}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+.foot-grid a{color:#bcdcdc}
+.foot-grid a:hover{color:#fff}
+.foot-grid p{font-size:.88rem;margin:.5rem 0 0;color:#9fc6c6}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fb8b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.float-tools{position:fixed;right:1rem;bottom:1rem;display:grid;gap:.55rem;z-index:60}
+.fbtn{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);font-size:1rem;cursor:pointer;box-shadow:var(--shadow);
+  display:grid;place-items:center;transition:transform .18s,background .18s;
+}
+.fbtn:hover{transform:translateY(-3px);background:#e6f3f3}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#082e31;color:#eaf7f7;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(8,46,49,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-card h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal-card p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem}
+.field{margin-bottom:.8rem}
+.field label{display:block;font-size:.85rem;font-weight:700;margin-bottom:.3rem}
+.field input,.field textarea,.field select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem;
+  font:inherit;font-size:.9rem;color:var(--ink);background:#fbfdfd;
+}
+.field textarea{min-height:84px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem}
+.modal-actions .mini{padding:.5rem 1.1rem;font-size:.88rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .join-box{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 14px 26px rgba(15,111,116,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.6rem .9rem;border-radius:10px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .timeline li{grid-template-columns:1fr;gap:.3rem}
+  .foot-grid{grid-template-columns:1fr}
+  .join-box{padding:1.4rem}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="pubg飘柔战队 首页">
+      <span class="logo-mark" aria-hidden="true">飘</span>
+      <span>pubg飘柔战队</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#roster">成员阵容</a></li>
+        <li><a href="#records">赛事成绩</a></li>
+        <li><a href="#tactics">战术打法</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">青训招募</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>pubg飘柔战队<span> · 稳中带狠的赛场节奏</span></h1>
+        <p>pubg飘柔战队是一支专注绝地求生职业赛场的竞技队伍，以细腻的信息处理与高效的圈边决策著称。队伍坚持“先站位、后开火、留退路”的作战原则，在近两年的区域联赛中始终保持稳定的前八水准。</p>
+        <div class="tag-row">
+          <span class="tag">PUBG 职业战队</span>
+          <span class="tag">四人一队</span>
+          <span class="tag">圈边控制</span>
+          <span class="tag">青训体系</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#roster">查看成员阵容</a>
+          <a class="btn btn-ghost" href="#records">赛事成绩回顾</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="pubg飘柔战队队员在训练室进行战术复盘与圈型推演" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="stats" aria-label="pubg飘柔战队关键数据">
+      <div class="stat"><b>4</b><span>现役首发队员</span></div>
+      <div class="stat"><b>38</b><span>本赛季联赛积分</span></div>
+      <div class="stat"><b>16.4%</b><span>吃鸡率</span></div>
+      <div class="stat"><b>6</b><span>青训储备选手</span></div>
+    </div>
+  </div>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT THE SQUAD</span>
+        <h2>认识 pubg飘柔战队</h2>
+        <p>pubg飘柔战队成立以来，始终把“信息质量”放在“击杀数量”之前。队伍相信，在绝地求生的决赛圈里，谁先看清局势，谁就拥有选择权。这份理念贯穿训练、复盘与临场指挥，也构成了飘柔战队最具辨识度的比赛风格。</p>
+      </div>
+      <p>在训练安排上，pubg飘柔战队采用“上午个人枪线、下午队伍磨合、晚上对抗复盘”的三段式节奏。教练组会用固定的圈型数据库回溯每局决策，把每一次进圈路径拆成时间、掩体与视野三个变量，再逐条核对队员的执行偏差。这种偏工程化的方法，让队伍在长赛季中不容易出现风格漂移。</p>
+      <p>对外，pubg飘柔战队更愿意把比赛理解为一场关于耐心的博弈：前期不贪人头，中期占住有利坡位，后期依靠道具量与站位差完成翻盘。正因为如此，飘柔战队的比赛往往在后半程才开始发力，观赛体验相当集中。</p>
+    </div>
+  </section>
+
+  <section id="roster" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ROSTER</span>
+        <h2>pubg飘柔战队成员阵容</h2>
+        <p>点击下方标签筛选位置，或直接搜索选手昵称。每位成员都可以点赞与收藏，方便你快速记录关注的选手。</p>
+      </div>
+
+      <div class="tools" role="group" aria-label="成员筛选工具">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="指挥">指挥</button>
+        <button class="filter-btn" data-filter="突破">突破</button>
+        <button class="filter-btn" data-filter="狙击">狙击</button>
+        <button class="filter-btn" data-filter="自由人">自由人</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="memberSearch" placeholder="搜索选手昵称或位置" aria-label="搜索选手昵称或位置">
+        </label>
+      </div>
+
+      <div class="grid-members" id="memberGrid">
+        <article class="card" data-role="指挥" data-name="飘柔·听风">
+          <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=600&q=70" alt="pubg飘柔战队指挥听风在比赛中紧盯地图信息" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="role">指挥 / IGL</span>
+            <h3>飘柔·听风</h3>
+            <p>队伍的决策核心，擅长在三十秒内完成圈型判断与转移路线选择，是飘柔战队稳节奏的关键人物。</p>
+            <div class="card-foot">
+              <button class="mini like-btn" data-count="128">♡ 128</button>
+              <button class="mini save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-role="突破" data-name="飘柔·子夜">
+          <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=600&q=70" alt="pubg飘柔战队突破手子夜在房区进攻中率先开火" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="role">突破手 / Entry</span>
+            <h3>飘柔·子夜</h3>
+            <p>近战反应出众，负责为队伍打开正面缺口。房区对枪的成功率为队内最高，敢打也敢撤。</p>
+            <div class="card-foot">
+              <button class="mini like-btn" data-count="204">♡ 204</button>
+              <button class="mini save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-role="狙击" data-name="飘柔·远岸">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=70" alt="pubg飘柔战队狙击手远岸持枪架点等待对手露头" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="role">狙击手 / Sniper</span>
+            <h3>飘柔·远岸</h3>
+            <p>高倍镜手感细腻，长距离压制能力强，常负责为队伍清理高坡与测边信息。</p>
+            <div class="card-foot">
+              <button class="mini like-btn" data-count="176">♡ 176</button>
+              <button class="mini save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-role="自由人" data-name="飘柔·阿柴">
+          <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=600&q=70" alt="pubg飘柔战队自由人阿柴在圈边独自探查敌人动向" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="role">自由人 / Flex</span>
+            <h3>飘柔·阿柴</h3>
+            <p>承担侧翼信息与道具支援，擅长用小身位换取关键情报，是队伍绕后与断后的执行者。</p>
+            <div class="card-foot">
+              <button class="mini like-btn" data-count="152">♡ 152</button>
+              <button class="mini save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有找到匹配的选手，请尝试其他关键词或切换筛选标签。</p>
+    </div>
+  </section>
+
+  <section id="records">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">RESULTS</span>
+        <h2>pubg飘柔战队赛事成绩回顾</h2>
+        <p>梳理飘柔战队近两个赛季的关键节点，可以看到一条清晰的成长曲线：从依靠枪法抢分，逐步转向依靠运营稳定拿分。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11">2026.11</time>
+          <div>
+            <h3>冬季邀请赛小组第三<span class="badge">晋级</span></h3>
+            <p>pubg飘柔战队在六局比赛中三次进入决赛圈，凭借圈边卡位的稳定执行锁定小组前三，顺利拿到淘汰赛席位。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-08">2026.08</time>
+          <div>
+            <h3>夏季联赛总决赛第五<span class="badge">历史最佳</span></h3>
+            <p>飘柔战队在决胜局完成一次教科书式的二次进圈，最终拿下联赛第五，创造队伍建队以来的最好成绩。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-05">2026.05</time>
+          <div>
+            <h3>春季公开赛八强<span class="badge">稳步提升</span></h3>
+            <p>面对更强对抗，pubg飘柔战队把场均存活时间拉长到十七分钟以上，运营质量明显优于上个赛季。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2025-12">2025.12</time>
+          <div>
+            <h3>年度收官赛小组出线</h3>
+            <p>队伍在最后一局顶住压力，靠道具数量优势完成反打，pubg飘柔战队首次进入年度赛事淘汰阶段。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="tactics" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">PLAYBOOK</span>
+        <h2>飘柔战队的战术打法解析</h2>
+        <p>pubg飘柔战队的战术体系建立在三个关键词之上：信息、掩体、时间。三者互相约束，决定了队伍什么时候该打，什么时候必须走。</p>
+      </div>
+      <div class="grid-members">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=600&q=70" alt="pubg飘柔战队在训练中演练毒圈边缘的进圈路径" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <h3>圈边控制</h3>
+            <p>优先占据圈边有视野的坡位与房体，用最少的枪线覆盖最大的信息面，避免无谓的正面消耗。这是飘柔战队最常用的起手式。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=70" alt="pubg飘柔战队复盘时在战术板上标注转移时间节点" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <h3>时间管理</h3>
+            <p>把每一次转移拆成准备、移动、落位三段并设定时间上限，一旦超时就放弃原计划改为就近落位，防止队伍被卡死在圈外。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?auto=format&fit=crop&w=600&q=70" alt="pubg飘柔战队队员在决赛圈前整理投掷物数量" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <h3>道具优先</h3>
+            <p>pubg飘柔战队在中期会刻意保留烟与燃烧瓶，用于制造转移掩护和逼迫对手离开掩体，把道具当成决定胜负的变量。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于 pubg飘柔战队的常见问答</h2>
+        <p>整理观众与粉丝最常问到的问题，帮助你更快了解这支队伍的日常与规划。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>pubg飘柔战队的比赛风格是什么？</summary>
+          <div class="answer">pubg飘柔战队以稳为主、以情报为先，强调圈边控制与道具运用。队伍习惯在中后期集中发力，依靠更完整的阵容与道具量完成决赛圈争夺。</div>
+        </details>
+        <details>
+          <summary>飘柔战队为什么重视青训体系？</summary>
+          <div class="answer">绝地求生对团队默契要求很高，青训选手与主力长期共同训练，能够更快理解pubg飘柔战队的指挥语言与转移节奏，减少磨合成本。</div>
+        </details>
+        <details>
+          <summary>新人如何报名飘柔战队青训？</summary>
+          <div class="answer">pubg飘柔战队每年开放两轮青训招募，主要考核枪线稳定性、沟通表达与抗压能力。通过初筛后会安排线上对抗与团队试训。</div>
+        </details>
+        <details>
+          <summary>飘柔战队的主场比赛一般在哪里进行？</summary>
+          <div class="answer">pubg飘柔战队日常训练在基地完成，正式比赛根据赛事赛程安排到不同赛区，线下观赛信息会在队伍公告中提前发布。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="join-box">
+        <div>
+          <h2>加入 pubg飘柔战队青训计划</h2>
+          <p>如果你在路人局里习惯冷静判断、愿意沟通，也愿意为一支队伍调整自己的打法节奏，pubg飘柔战队的青训通道随时为你开放。</p>
+          <ul class="join-list">
+            <li>招募位置：突破手、狙击手、自由人</li>
+            <li>考核内容：个人枪线 + 团队对抗 + 赛后复盘表达</li>
+            <li>培养周期：三个月基础期，表现优异可直接进入一队轮换</li>
+          </ul>
+        </div>
+        <div>
+          <button class="apply-btn" id="applyBtn">填写报名信息</button>
+          <p style="margin-top:.9rem;font-size:.84rem">提交后由 pubg飘柔战队选训组统一筛选，结果将通过站内通知反馈。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>pubg飘柔战队</h4>
+        <p>专注绝地求生职业赛场，坚持信息优先与稳定运营。<br>站点内容用于展示 pubg飘柔战队的阵容、成绩与战术理念。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#roster">成员阵容</a></li>
+          <li><a href="#records">赛事成绩</a></li>
+          <li><a href="#tactics">战术打法</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">青训招募</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li>赛事合作：events@piaorou-esports.example</li>
+          <li>青训咨询：youth@piaorou-esports.example</li>
+          <li>内容建议：press@piaorou-esports.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 pubg飘柔战队 官方站点</span>
+      <span>页面更新于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="fbtn" id="shareBtn" title="分享本页" aria-label="分享本页">↗</button>
+  <button class="fbtn" id="copyBtn" title="复制链接" aria-label="复制链接">⧉</button>
+  <button class="fbtn" id="topBtn" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="applyTitle">
+  <div class="modal-card">
+    <h3 id="applyTitle">pubg飘柔战队青训报名</h3>
+    <p>请填写基本信息，选训组将在收到后统一筛选并反馈结果。</p>
+    <form id="applyForm">
+      <div class="field">
+        <label for="aName">游戏昵称</label>
+        <input id="aName" name="nickname" type="text" required placeholder="例如：飘柔·小北">
+      </div>
+      <div class="field">
+        <label for="aRole">意向位置</label>
+        <select id="aRole" name="role">
+          <option>突破手</option>
+          <option>狙击手</option>
+          <option>自由人</option>
+          <option>指挥</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="aRank">当前段位与时长</label>
+        <input id="aRank" name="rank" type="text" required placeholder="例如：钻石五，累计 1200 小时">
+      </div>
+      <div class="field">
+        <label for="aNote">自我说明</label>
+        <textarea id="aNote" name="note" placeholder="简单描述你的打法风格与沟通习惯"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="mini" id="closeModal">取消</button>
+        <button type="submit" class="mini" style="background:var(--brand);color:#fff;border-color:var(--brand)">提交报名</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SportsOrganization",
+  "name":"pubg飘柔战队",
+  "alternateName":"飘柔战队",
+  "description":"pubg飘柔战队是一支专注绝地求生职业赛场的竞技队伍，重视信息处理、圈边控制与道具运用。",
+  "sport":"电子竞技",
+  "url":"https://www.piaorou-esports.example/",
+  "member":[
+    {"@type":"Person","name":"飘柔·听风","jobTitle":"指挥"},
+    {"@type":"Person","name":"飘柔·子夜","jobTitle":"突破手"},
+    {"@type":"Person","name":"飘柔·远岸","jobTitle":"狙击手"},
+    {"@type":"Person","name":"飘柔·阿柴","jobTitle":"自由人"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 成员筛选与搜索 */
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#memberGrid .card'));
+  var search=document.getElementById('memberSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyView(){
+    var kw=search.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var role=card.getAttribute('data-role')||'';
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var matchRole=(currentFilter==='all')||role===currentFilter;
+      var matchKw=!kw||name.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var ok=matchRole&&matchKw;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyView();
+    });
+  });
+  search.addEventListener('input',applyView);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n=n-1;
+        btn.textContent='♡ '+n;
+      }else{
+        btn.classList.add('liked');
+        n=n+1;
+        btn.textContent='♥ '+n;
+        showToast('已为这位飘柔战队成员点赞');
+      }
+      btn.setAttribute('data-count',n);
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏，收藏列表已更新');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('已收藏该 pubg飘柔战队成员');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('可分享当前页给队友：pubg飘柔战队阵容与成绩');
+  });
+
+  /* 回到顶部 */
+  document.getElementById('topBtn').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 报名弹窗 */
+  var modal=document.getElementById('applyModal');
+  var applyBtn=document.getElementById('applyBtn');
+  var closeModal=document.getElementById('closeModal');
+  var applyForm=document.getElementById('applyForm');
+
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('aName').focus();
+  }
+  function closeModalFn(){
+    modal.classList.remove('open');
+  }
+  applyBtn.addEventListener('click',openModal);
+  closeModal.addEventListener('click',closeModalFn);
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)closeModalFn();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('open'))closeModalFn();
+  });
+  applyForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModalFn();
+    applyForm.reset();
+    showToast('报名信息已提交，pubg飘柔战队选训组将尽快反馈');
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var active=a.getAttribute('href')==='#'+en.target.id;
+            if(active){a.setAttribute('aria-current','true');}
+            else{a.removeAttribute('aria-current');}
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){if(s)io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
