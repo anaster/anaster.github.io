@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芒果TV在线观看综艺_芒果TV综艺节目全集免费看_芒果TV综艺频道推荐</title>
+<meta name="description" content="芒果TV在线观看综艺频道，汇集热播综艺节目单、完整节目介绍与观看指南，支持多端流畅播放与清晰度选择，随时随地追看芒果TV综艺。">
+<meta name="keywords" content="芒果TV在线观看综艺,芒果TV综艺,综艺节目,在线观看">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="芒果TV在线观看综艺">
+<meta property="og:description" content="芒果TV在线观看综艺频道，热播综艺节目单、观看指南与节目解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#ff6a1f;
+  --brand-dark:#d9430a;
+  --brand-soft:#fff1e8;
+  --ink:#1d2233;
+  --ink-2:#4a5166;
+  --muted:#7b8399;
+  --line:#e6e9f2;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --accent:#1f6feb;
+  --accent-soft:#eaf1fe;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(29,34,51,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.35;}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--ink);font-weight:700;}
+.nav-links{display:flex;gap:.3rem;margin-left:auto;flex-wrap:wrap;}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none;}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.35rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#241a3d 0%,#3d2160 45%,#8a2f16 100%);
+  color:#fff;padding:4rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 55%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,106,31,.42),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.2rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:#ffb37a;}
+.hero p{color:rgba(255,255,255,.86);max-width:44ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(255,106,31,.35);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);}
+.btn:focus-visible{outline:2px solid #ffb37a;outline-offset:3px;}
+.hero-poster{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4);
+  border:1px solid rgba(255,255,255,.2);
+}
+.hero-poster img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffb37a;}
+.hero-stats span{font-size:.85rem;color:rgba(255,255,255,.75);}
+
+/* sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);}
+.section-head p{color:var(--ink-2);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand-dark);background:var(--brand-soft);padding:.15rem .7rem;border-radius:6px;margin-bottom:.7rem;
+}
+
+/* cards */
+.card-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(29,34,51,.14);border-color:#ffd0b3;}
+.card h3{font-size:1.06rem;}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.8rem;}
+.card .tag{
+  display:inline-block;font-size:.76rem;color:var(--brand-dark);background:var(--brand-soft);
+  padding:.1rem .55rem;border-radius:6px;margin-right:.35rem;
+}
+.meta-row{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:var(--muted);}
+
+/* program list w/ media */
+.prog-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.prog-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(29,34,51,.14);}
+.prog-card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.prog-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.prog-body h3{font-size:1.02rem;margin:0;}
+.prog-body p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.prog-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+
+/* interactions */
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.84rem;color:var(--ink-2);cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.icon-btn:hover{background:var(--brand-soft);border-color:#ffd0b3;color:var(--brand-dark);}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.icon-btn.liked{background:#ffe3d5;border-color:#ffb38c;color:var(--brand-dark);}
+.icon-btn.saved{background:var(--accent-soft);border-color:#b9d0fb;color:#1752ac;}
+
+/* filter */
+.filter-bar{
+  display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:#ffd0b3;color:var(--brand-dark);}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink);}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.search-input{
+  margin-left:auto;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;min-width:min(260px,60vw);background:#fff;color:var(--ink);
+}
+.search-input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.empty-tip{color:var(--muted);font-size:.92rem;padding:.6rem 0;display:none;}
+.empty-tip.show{display:block;}
+
+/* guide */
+.guide{background:linear-gradient(180deg,#fff,#f2f4fa);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.step-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:step;}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.1rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-12px;left:1rem;width:28px;height:28px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.85rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(255,106,31,.4);
+}
+.step h3{font-size:1rem;margin-top:.6rem;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .plus{color:var(--brand);transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1rem;}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0;}
+
+/* timeline / news */
+.news-list{display:grid;gap:.9rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#ffd0b3;transform:translateX(4px);}
+.news-date{
+  font-size:.8rem;color:var(--brand-dark);background:var(--brand-soft);
+  padding:.25rem .6rem;border-radius:8px;white-space:nowrap;font-weight:700;
+}
+.news-item h3{font-size:1rem;margin:0 0 .25rem;}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* newsletter */
+.cta{
+  background:linear-gradient(135deg,#1d2233,#3a2a58);
+  color:#fff;border-radius:22px;padding:2.2rem 1.6rem;text-align:center;
+  box-shadow:0 20px 50px rgba(29,34,51,.25);
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.8rem);}
+.cta p{color:rgba(255,255,255,.8);max-width:56ch;margin:0 auto 1.2rem;}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;}
+.cta-form input{
+  border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);
+  color:#fff;padding:.65rem 1.2rem;min-width:min(260px,70vw);font-size:.92rem;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.55);}
+.cta-form input:focus{outline:2px solid #ffb37a;outline-offset:2px;}
+
+/* footer */
+.site-footer{background:#111528;color:rgba(255,255,255,.72);padding:2.6rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(2,1fr);gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;}
+.site-footer a:hover{color:#ffb37a;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:rgba(255,255,255,.55);
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:rgba(29,34,51,.94);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(255,106,31,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+.to-top:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-poster{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 5vw 1rem;gap:.2rem;
+    display:none;box-shadow:0 12px 24px rgba(29,34,51,.1);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.65rem .8rem;border-radius:10px;}
+  .hero{padding:2.6rem 0 2.2rem;}
+  section{padding:2.4rem 0;}
+  .search-input{margin-left:0;width:100%;min-width:0;}
+  .filter-bar{gap:.45rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .prog-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"芒果TV在线观看综艺",
+  "url":"https://www.example.com/",
+  "description":"芒果TV在线观看综艺频道，汇集热播综艺节目单、完整节目介绍与观看指南，支持多端流畅播放与清晰度选择。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"芒果TV在线观看综艺",
+  "url":"https://www.example.com/",
+  "logo":"https://www.example.com/logo.png",
+  "description":"聚焦芒果TV在线观看综艺信息与节目推荐的品牌站点。"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">芒果TV<span>在线观看综艺</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#hot">热播综艺</a>
+      <a href="#programs">节目片库</a>
+      <a href="#guide">观看指南</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">2026 年度综艺观看参考站</span>
+        <h1 id="heroTitle">芒果TV在线观看综艺，<em>好节目一站式追更</em></h1>
+        <p>从音乐竞演到生活慢综艺，从恋爱观察到舞台选秀，这里整理了芒果TV在线观看综艺的节目单与观看方式，帮你少走弯路，把有限的休闲时间留给真正值得看的节目。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">查看节目片库</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>收录综艺节目</span></div>
+          <div><strong>86%</strong><span>多端高清播放覆盖率</span></div>
+          <div><strong>24h</strong><span>节目更新追踪</span></div>
+        </div>
+      </div>
+      <div class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="芒果TV在线观看综艺频道节目画面，舞台灯光下的综艺录制现场">
+      </div>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">HOT</span>
+        <h2 id="hotTitle">本周值得关注的芒果TV综艺</h2>
+        <p>以下节目在近期讨论度较高，适合从最新一期切入，再回头补看往期。每档节目附有观看提示，方便你在芒果TV在线观看综艺时快速定位。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="meta-row"><span class="tag">音乐竞演</span><span class="tag">周末档</span></div>
+          <h3>声浪突围</h3>
+          <p>以原创曲目为核心的舞台竞演节目，赛制强调实时改编与现场乐队配合。看点在于每轮限时创作，选手需要在短时间内完成编曲、排练与舞台呈现。</p>
+          <div class="meta-row">
+            <button class="icon-btn like-btn" type="button" data-count="1284">♡ <span class="num">1284</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="meta-row"><span class="tag">生活慢综</span><span class="tag">周四档</span></div>
+          <h3>小城慢食记</h3>
+          <p>节目走访多座小城，跟随本地厨师与摊主记录一日三餐。镜头节奏舒缓，适合在下班后打开芒果TV在线观看综艺时当作放松内容。</p>
+          <div class="meta-row">
+            <button class="icon-btn like-btn" type="button" data-count="967">♡ <span class="num">967</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="meta-row"><span class="tag">观察类</span><span class="tag">周三档</span></div>
+          <h3>心动信号站</h3>
+          <p>多组嘉宾在同居环境中相处，观察室成员同步点评。节目讨论的是沟通方式与边界感，适合情侣与朋友一起观看并展开话题。</p>
+          <div class="meta-row">
+            <button class="icon-btn like-btn" type="button" data-count="1542">♡ <span class="num">1542</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" aria-labelledby="progTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">LIBRARY</span>
+        <h2 id="progTitle">综艺节目片库与筛选</h2>
+        <p>可按类型筛选或直接搜索节目名称，页面会即时反馈结果，帮助你更快找到想看的芒果TV综艺。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="节目类型筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="音乐">音乐</button>
+        <button class="chip" type="button" data-filter="生活">生活</button>
+        <button class="chip" type="button" data-filter="观察">观察</button>
+        <button class="chip" type="button" data-filter="竞技">竞技</button>
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索节目名称，如：声浪" aria-label="搜索综艺节目">
+      </div>
+
+      <div class="card-grid" id="progGrid">
+        <article class="prog-card" data-cat="音乐" data-name="声浪突围">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="声浪突围音乐竞演综艺舞台现场，灯光与乐队设备">
+          <div class="prog-body">
+            <h3>声浪突围</h3>
+            <p>原创音乐竞演，限时改编与现场乐队是最大看点。</p>
+            <div class="prog-foot"><span class="meta-row">更新至第 8 期</span>
+              <button class="icon-btn like-btn" type="button" data-count="642">♡ <span class="num">642</span></button></div>
+          </div>
+        </article>
+
+        <article class="prog-card" data-cat="生活" data-name="小城慢食记">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=70" alt="小城慢食记生活慢综艺中的小城餐馆与家常菜">
+          <div class="prog-body">
+            <h3>小城慢食记</h3>
+            <p>走访小城街巷，记录一日三餐背后的普通人与手艺。</p>
+            <div class="prog-foot"><span class="meta-row">更新至第 12 期</span>
+              <button class="icon-btn like-btn" type="button" data-count="518">♡ <span class="num">518</span></button></div>
+          </div>
+        </article>
+
+        <article class="prog-card" data-cat="观察" data-name="心动信号站">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=70" alt="心动信号站观察类综艺中嘉宾在客厅交流的场景">
+          <div class="prog-body">
+            <h3>心动信号站</h3>
+            <p>观察室点评与真实相处并行，讨论沟通与边界感。</p>
+            <div class="prog-foot"><span class="meta-row">更新至第 6 期</span>
+              <button class="icon-btn like-btn" type="button" data-count="734">♡ <span class="num">734</span></button></div>
+          </div>
+        </article>
+
+        <article class="prog-card" data-cat="竞技" data-name="向前冲营地">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=700&q=70" alt="向前冲营地竞技类综艺的户外挑战赛道与选手">
+          <div class="prog-body">
+            <h3>向前冲营地</h3>
+            <p>户外团队挑战，体能、协作与临场判断缺一不可。</p>
+            <div class="prog-foot"><span class="meta-row">更新至第 10 期</span>
+              <button class="icon-btn like-btn" type="button" data-count="455">♡ <span class="num">455</span></button></div>
+          </div>
+        </article>
+
+        <article class="prog-card" data-cat="音乐" data-name="晚安唱片机">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=70" alt="晚安唱片机音乐类综艺中的录音室与麦克风">
+          <div class="prog-body">
+            <h3>晚安唱片机</h3>
+            <p>深夜音乐访谈，歌手与制作人聊创作背后的取舍。</p>
+            <div class="prog-foot"><span class="meta-row">更新至第 4 期</span>
+              <button class="icon-btn like-btn" type="button" data-count="389">♡ <span class="num">389</span></button></div>
+          </div>
+        </article>
+
+        <article class="prog-card" data-cat="生活" data-name="周末改造局">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="周末改造局生活类综艺中的家居空间改造现场">
+          <div class="prog-body">
+            <h3>周末改造局</h3>
+            <p>设计师与嘉宾合作，在有限预算内完成小空间翻新。</p>
+            <div class="prog-foot"><span class="meta-row">更新至第 5 期</span>
+              <button class="icon-btn like-btn" type="button" data-count="402">♡ <span class="num">402</span></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的节目，换个关键词或切换类型试试。</p>
+    </div>
+  </section>
+
+  <section class="guide" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2 id="guideTitle">芒果TV在线观看综艺的四个步骤</h2>
+        <p>无论是手机、平板还是电视端，观看流程基本一致。以下步骤按常见使用场景整理，帮助新用户快速上手。</p>
+      </div>
+      <div class="step-grid">
+        <div class="step">
+          <h3>选择终端</h3>
+          <p>手机适合通勤碎片时间，电视端适合家庭共享。建议根据观看场景选择，避免长时间小屏追剧带来的视觉疲劳。</p>
+        </div>
+        <div class="step">
+          <h3>定位节目</h3>
+          <p>通过首页推荐位、分类频道或搜索框找到目标综艺，优先查看更新期数与是否有会员专属内容。</p>
+        </div>
+        <div class="step">
+          <h3>设置清晰度</h3>
+          <p>网络稳定时选择高清或超清，移动数据场景建议切换标清，减少卡顿与流量消耗。</p>
+        </div>
+        <div class="step">
+          <h3>收藏追更</h3>
+          <p>加入收藏或追更列表，新一期上线时会有提醒，不必每次手动搜索芒果TV在线观看综艺的节目名称。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">NEWS</span>
+        <h2 id="newsTitle">近期综艺动态与看点解析</h2>
+        <p>整理近期的节目调整、赛制变化与口碑走向，帮助你在芒果TV在线观看综艺之前先了解大致情况。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">2026-12-22</span>
+          <div>
+            <h3>声浪突围半决赛赛制升级</h3>
+            <p>半决赛新增“盲选合作”环节，选手在看不到搭档的情况下完成编曲分工，现场观众投票权重提升至六成，节目悬念明显增强。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-12-20</span>
+          <div>
+            <h3>小城慢食记第二季定档</h3>
+            <p>新一季将走访更多沿海与山区间的小城，镜头语言保持克制，导演组表示会减少旁白，让食物与环境本身说话。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-12-18</span>
+          <div>
+            <h3>心动信号站口碑回升</h3>
+            <p>本期嘉宾在冲突处理上表现成熟，观察室讨论也从情绪转向具体沟通方法，社交平台相关话题阅读量持续上升。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-12-15</span>
+          <div>
+            <h3>向前冲营地安全预案调整</h3>
+            <p>节目组对高难度关卡增加保护措施，并延长选手赛前热身时间，竞技强度与安全性之间取得更好平衡。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">观看常见问题</h2>
+        <p>关于清晰度、追更、多端同步与内容查找的高频疑问，集中解答如下。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么有的综艺需要会员才能看完整版？
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>部分节目会提供免费版与会员加长版，会员版通常包含更多幕后花絮与完整舞台内容。普通用户仍可观看免费部分，不影响理解主线剧情与赛制走向。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机、平板和电视端观看进度能同步吗？
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>登录同一账号后，观看进度会在多端同步。若发现不同步，可先检查是否登录了不同账号，或手动下拉刷新播放记录页面。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">怎么快速找到想看的那一期？
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>进入节目详情页后，在选集区域按上线时间排序即可定位；也可使用本页上方的搜索与类型筛选，先确定节目，再前往观看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">观看时画面卡顿有什么处理办法？
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>优先切换清晰度并检查网络环境；如使用移动数据，建议关闭后台同步类应用。若仍卡顿，可尝试重启播放器或更换网络后再试。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">加入综艺追更提醒</h2>
+        <p>留下邮箱，我们会在每周节目单更新后发送一次整理好的观看提示，包含芒果TV在线观看综艺的更新期数与看点，不做多余打扰。</p>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="email" id="ctaEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅提醒</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2 id="aboutTitle">关于本页内容</h2>
+      </div>
+      <p>本页面是一份面向观众的芒果TV在线观看综艺参考指南，内容以节目类型、观看流程、片库筛选与问答为主，所有节目信息均为示例性整理，用于演示页面结构与响应式呈现方式。我们希望用清晰的层级与克制的排版，让读者在几屏之内完成从“想看什么”到“怎么开始看”的判断。</p>
+      <p>页面采用语义化 HTML5 结构，配合弹性网格与媒体查询，在手机、平板与桌面浏览器中都能保持可读性；图片均设置自适应尺寸，避免在小屏上溢出。若你愿意，也可以关注下方的链接，获取后续的综艺资讯更新。</p>
+      <div class="meta-row" style="margin-top:1rem">
+        <button class="icon-btn" id="copyBtn" type="button">🔗 复制本页链接</button>
+        <button class="icon-btn" id="likePageBtn" type="button">♡ 觉得有用 <span id="pageLikeNum">238</span></button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>芒果TV在线观看综艺</h3>
+        <p style="font-size:.9rem">专注综艺观看参考与节目片库整理，帮助观众高效选择、安心追更。内容仅作信息展示与页面演示。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#hot">热播综艺</a></li>
+          <li><a href="#programs">节目片库</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与说明</h3>
+        <ul>
+          <li><a href="#about">关于本页</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#ctaTitle">追更提醒</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 芒果TV在线观看综艺 · 观看参考站</span>
+      <span>内容更新时间：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'), toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){ toast.classList.remove('show'); },1800);
+  }
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var val=parseInt(btn.dataset.count,10);
+      var liked=btn.classList.toggle('liked');
+      val = liked ? val+1 : val-1;
+      btn.dataset.count=val;
+      numEl.textContent=val;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+    });
+  });
+
+  /* save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，记得回来追更' : '已取消收藏');
+    });
+  });
+
+  /* filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var searchInput=document.getElementById('searchInput');
+  var cards=document.querySelectorAll('#progGrid .prog-card');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.dataset.cat || '';
+      var name=(card.dataset.name || '').toLowerCase();
+      var okCat = currentFilter==='all' || cat===currentFilter;
+      var okKw = !kw || name.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen?'true':'false');
+    });
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* copy link */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    } else {
+      var ta=document.createElement('textarea');
+      ta.value=url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:document.title, text:'芒果TV在线观看综艺频道', url:window.location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('可复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* page like */
+  var pageLikeBtn=document.getElementById('likePageBtn');
+  pageLikeBtn.addEventListener('click',function(){
+    var num=document.getElementById('pageLikeNum');
+    var liked=pageLikeBtn.classList.toggle('liked');
+    var v=parseInt(num.textContent,10);
+    num.textContent = liked ? v+1 : v-1;
+    if(liked) showToast('感谢你的反馈');
+  });
+
+  /* subscribe */
+  document.getElementById('ctaForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('ctaEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    document.getElementById('ctaEmail').value='';
+    showToast('订阅成功，每周更新提醒已开启');
+  });
+})();
+</script>
+</body>
+</html>
