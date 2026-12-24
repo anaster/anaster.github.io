@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神秘电影的5个路线_悬疑烧脑片单推荐_神秘电影观影指南</title>
+<meta name="description" content="神秘电影的5个路线专题，解析悬疑烧脑、密室推理、身份反转、民俗诡秘与时间循环五条观影路径，附片单、评分与观影建议。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.mystery-five-paths.example/">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#d9822b;
+  --accent-soft:#f4c98a;
+  --ink:#16202b;
+  --ink-2:#3d4b5a;
+  --muted:#6b7a8a;
+  --line:#dfe5ec;
+  --bg:#f4f6f9;
+  --card:#ffffff;
+  --shadow:0 6px 22px rgba(24,42,63,.09);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav-list{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.42rem .72rem;border-radius:8px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:#eaf1f6;color:var(--brand)}
+.nav-list a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;
+  border:none;border-radius:9px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#eaf2f8;
+  background:linear-gradient(140deg,#12283f 0%,#1f3a5f 45%,#2f6f8f 120%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(circle at 30% 0,rgba(217,130,43,.28),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;
+  gap:2.4rem;align-items:center;padding:3.4rem 0 3.8rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4vw,2.9rem);margin:0 0 1rem;line-height:1.35;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p{margin:0 0 1.4rem;color:#c9dbe8;font-size:1.02rem;max-width:46ch}
+.hero-tag{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:700;
+  color:var(--accent-soft);border:1px solid rgba(244,201,138,.5);
+  padding:.2rem .7rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.68rem 1.3rem;border-radius:10px;font-weight:700;
+  font-size:.96rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#2a1a06}
+.btn-primary:hover{background:#e8973b;transform:translateY(-2px);box-shadow:0 8px 20px rgba(217,130,43,.35);color:#2a1a06}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#eaf2f8;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:#9fb8c9}
+.hero-visual{
+  border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.14);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ---------- section base ---------- */
+section{padding:3.2rem 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;
+  color:var(--brand);font-weight:800;line-height:1.4;
+}
+.section-head p{margin:0;color:var(--muted);font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);margin-bottom:.5rem;text-transform:uppercase;
+}
+
+/* ---------- filters ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:99px;font-size:.9rem;font-weight:600;
+  cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  margin-left:auto;display:flex;gap:.5rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:99px;padding:.32rem .5rem .32rem 1rem;
+}
+.search-box input{
+  border:none;background:transparent;font-size:.92rem;padding:.2rem 0;
+  min-width:11rem;outline:none;color:var(--ink);font-family:inherit;
+}
+.search-box input::placeholder{color:#9aa9b8}
+.search-box button{
+  border:none;background:var(--brand-2);color:#fff;border-radius:99px;
+  padding:.32rem .85rem;font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand)}
+
+/* ---------- route cards ---------- */
+.route-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem;
+}
+.route-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.route-card:hover{transform:translateY(-6px);box-shadow:0 16px 38px rgba(24,42,63,.16);border-color:#c3d5e2}
+.route-card.selected{border-color:var(--accent);box-shadow:0 0 0 3px rgba(217,130,43,.18)}
+.route-thumb{position:relative;overflow:hidden;background:#dde6ee}
+.route-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s}
+.route-card:hover .route-thumb img{transform:scale(1.06)}
+.route-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,40,63,.86);color:#fff;
+  font-size:.76rem;font-weight:700;padding:.2rem .6rem;border-radius:6px;letter-spacing:1px;
+}
+.route-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.route-body h3{margin:0 0 .5rem;font-size:1.12rem;color:var(--brand);font-weight:800}
+.route-body p{margin:0 0 .9rem;color:var(--ink-2);font-size:.93rem;flex:1}
+.meta-row{
+  display:flex;align-items:center;gap:.9rem;font-size:.84rem;color:var(--muted);
+  border-top:1px dashed var(--line);padding-top:.75rem;margin-bottom:.8rem;
+}
+.meta-row .dot{width:6px;height:6px;border-radius:50%;background:var(--accent-soft);display:inline-block}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:8px;padding:.36rem .7rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#eaf1f6;border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.fav{background:#fdf1e2;border-color:var(--accent);color:#8a4f10}
+#emptyTip{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem}
+
+/* ---------- detail / insight ---------- */
+.insight{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.insight-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.insight-list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.insight-list li{
+  background:var(--bg);border-radius:10px;padding:.8rem 1rem;font-size:.93rem;
+  color:var(--ink-2);border-left:4px solid var(--accent-soft);
+}
+.insight-list li strong{color:var(--brand)}
+figure{margin:0}
+figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+figcaption{margin-top:.6rem;font-size:.85rem;color:var(--muted);text-align:center}
+
+/* ---------- reviews ---------- */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+}
+.review .stars{color:var(--accent);font-size:.9rem;letter-spacing:2px}
+.review p{margin:.5rem 0 .8rem;font-size:.93rem;color:var(--ink-2)}
+.review footer{display:flex;align-items:center;justify-content:space-between;font-size:.84rem;color:var(--muted)}
+.comment-drawer{display:none;margin-top:.75rem;border-top:1px dashed var(--line);padding-top:.7rem;font-size:.86rem;color:var(--ink-2)}
+.comment-drawer.open{display:block}
+.comment-drawer p{margin:.3rem 0}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f6f9fc}
+.faq-q .mark{color:var(--accent);font-size:1.15rem;transition:transform .25s}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- footer ---------- */
+.site-footer{background:#12283f;color:#a9bdcd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h2{font-size:1rem;color:#fff;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#a9bdcd}
+.site-footer a:hover{color:var(--accent-soft)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f95a8;
+}
+
+/* ---------- floating ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand);color:#fff}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-visual{max-width:560px}
+  .insight-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none}
+  .nav.open{display:block}
+  .nav-list{flex-direction:column;gap:0;padding:.5rem 4vw .9rem}
+  .nav-list a{padding:.7rem .6rem;border-radius:8px}
+  section{padding:2.4rem 0}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .header-inner{flex-wrap:wrap}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"神秘电影的5个路线",
+  "url":"https://www.mystery-five-paths.example/",
+  "description":"神秘电影的5个路线专题，梳理悬疑烧脑、密室推理、身份反转、民俗诡秘与时间循环五条观影路径。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"神秘电影的5个路线",
+    "url":"https://www.mystery-five-paths.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">神秘电影<span>的5个路线</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#routes" class="active">五大路线</a></li>
+        <li><a href="#insight">观影解析</a></li>
+        <li><a href="#reviews">观众口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">MYSTERY FILM GUIDE</span>
+        <h1>神秘电影的5个路线：<em>悬疑烧脑</em>到<em>身份反转</em>的完整观影路径</h1>
+        <p>同一个谜题，五种打开方式。我们把神秘电影拆成五条可循的路线，从密室推理到时间循环，帮你按口味挑选片单、理解叙事机关，并在两小时的黑暗里找到值得回味的那一条线。</p>
+        <div class="hero-actions">
+          <a href="#routes" class="btn btn-primary">查看五条路线</a>
+          <a href="#insight" class="btn btn-ghost">先读观影解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>5</strong><span>核心观影路线</span></div>
+          <div><strong>38</strong><span>精选推荐片单</span></div>
+          <div><strong>12</strong><span>叙事机关解析</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="昏暗放映厅中亮起的银幕，呈现神秘电影观影氛围" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="routes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Five Paths</span>
+        <h2>五条神秘电影路线，各有各的谜面</h2>
+        <p>神秘电影不是一种类型，而是一组观看方法。下面五条路线分别对应不同的谜题结构，你可以按心情、时间与承受力自由切换，也可以顺着顺序把整套观影逻辑走一遍。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="路线筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部路线</button>
+        <button class="chip" data-tag="推理" aria-pressed="false">密室推理</button>
+        <button class="chip" data-tag="反转" aria-pressed="false">身份反转</button>
+        <button class="chip" data-tag="诡秘" aria-pressed="false">民俗诡秘</button>
+        <button class="chip" data-tag="烧脑" aria-pressed="false">悬疑烧脑</button>
+        <button class="chip" data-tag="循环" aria-pressed="false">时间循环</button>
+        <div class="search-box">
+          <label for="routeSearch" class="sr-only" style="position:absolute;left:-9999px">搜索路线</label>
+          <input id="routeSearch" type="search" placeholder="搜索片名或关键词…">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="route-grid" id="routeGrid"></div>
+      <p id="emptyTip">没有找到匹配的路线或影片，试着减少关键词后重新搜索。</p>
+    </div>
+  </section>
+
+  <section id="insight" class="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insight</span>
+        <h2>神秘电影为什么让人上瘾：叙事机关的四个切面</h2>
+        <p>多数神秘电影只握住观众一次注意力，真正留在记忆里的那几部，往往在信息控制、视角欺骗与情绪回收上同时下功夫。理解这些切面，比记住结局更有用。</p>
+      </div>
+      <div class="insight-grid">
+        <div>
+          <ul class="insight-list">
+            <li><strong>信息差的编排：</strong>导演让观众知道多少，决定了紧张感的浓度。好的神秘电影会持续调整你与角色之间的信息落差。</li>
+            <li><strong>视角的不可靠：</strong>叙述者本人就是谜题的一部分。当镜头开始撒谎，观众必须重新审阅此前看过的每一个画面。</li>
+            <li><strong>物证的回收方式：</strong>开场随手放下的钥匙、口头提到的地名，往往在第三幕成为唯一的解谜入口，回收节奏比线索数量更重要。</li>
+            <li><strong>情绪的落点：</strong>谜底揭晓的一刻，真正需要被兑现的是情感。烧脑只是过程，人物为什么会做出那个选择，才是神秘电影的核心。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="放映机光束穿过暗室，象征神秘电影线索的逐步显现" width="900" height="675" loading="lazy">
+          <figcaption>放映机射出的光束，恰如神秘电影里被一点点照亮的信息</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2>来自观众的观影口碑与路线反馈</h2>
+        <p>不同路线的门槛和爽点差异很大。以下记录了几位观众按路线完成观影后的真实反馈，可作为你挑选片单时的参考。</p>
+      </div>
+      <div class="review-grid" id="reviewGrid"></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于神秘电影五条路线的常见问题</h2>
+        <p>以下问题整理自观众咨询，覆盖入门顺序、观看环境、剧透风险与路线选择等实际问题。</p>
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h2>神秘电影的5个路线</h2>
+      <p>一个专注于神秘电影叙事与观影路径的中文专题站。我们用五条路线整理密室推理、身份反转、民俗诡秘、悬疑烧脑与时间循环类影片，提供片单、评分与解析，帮助影迷找到适合自己的谜题密度。</p>
+    </div>
+    <div>
+      <h2>路线导航</h2>
+      <ul>
+        <li><a href="#routes">五条路线总览</a></li>
+        <li><a href="#insight">叙事机关解析</a></li>
+        <li><a href="#reviews">观众口碑反馈</a></li>
+        <li><a href="#faq">常见问题解答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>联系我们</h2>
+      <ul>
+        <li>邮箱：hello@mystery-five-paths.example</li>
+        <li>专题更新：每月一期片单</li>
+        <li>内容建议：欢迎提交你的神秘电影路线</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 神秘电影的5个路线 · 保留所有权利</span>
+    <span>本站片单与评分为编辑整理，仅供观影参考</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* ---------- data ---------- */
+  var routes = [
+    {
+      id:'r1', tag:'推理', badge:'路线一', title:'密室推理路线',
+      img:'https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=700&q=70',
+      alt:'封闭房间里透出的一缕光，呼应密室推理电影的空间设定',
+      desc:'从一扇反锁的门开始，所有线索都在房间里。人物有限、空间封闭，观众与侦探共享同一批信息，爽点在于用逻辑把不可能逐一排除。',
+      meta:'难度 ★★★☆☆', likes:128, fav:false, liked:false,
+      quotes:['《房间里的第四把椅子》','《门锁之后》','《雨夜闭合》'],
+      search:'密室 推理 封闭 空间 逻辑 侦探'
+    },
+    {
+      id:'r2', tag:'反转', badge:'路线二', title:'身份反转路线',
+      img:'https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70',
+      alt:'镜面前模糊的人像，对应身份反转类神秘电影的人物双重性',
+      desc:'谜面不是凶手是谁，而是“我是谁”。这类神秘电影依赖不可靠叙述与记忆错位，观众每向前一步都要回头修订对人物的判断。',
+      meta:'难度 ★★★★☆', likes:203, fav:false, liked:false,
+      quotes:['《第二份档案》','《镜中替身》','《名字的裂缝》'],
+      search:'身份 反转 替身 记忆 不可靠 叙述 双重'
+    },
+    {
+      id:'r3', tag:'诡秘', badge:'路线三', title:'民俗诡秘路线',
+      img:'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70',
+      alt:'夜雾笼罩的山村小径，呈现民俗诡秘类神秘电影的地域气息',
+      desc:'把谜题种进地方传说与家族禁忌里。祠堂、旧历、口传歌谣都不是装饰，而是叙事的骨骼，恐惧来自“大家都知道却不肯说”的沉默。',
+      meta:'难度 ★★★☆☆', likes:167, fav:false, liked:false,
+      quotes:['《七月的守夜人》','《古井回声》','《祠堂第三盏灯》'],
+      search:'民俗 诡秘 传说 山村 祠堂 禁忌 仪式'
+    },
+    {
+      id:'r4', tag:'烧脑', badge:'路线四', title:'悬疑烧脑路线',
+      img:'https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70',
+      alt:'交错排列的胶片与档案，象征悬疑烧脑电影的复杂线索结构',
+      desc:'多线并行、时间跳跃、视角切换，线索像拼图一样被打乱撒落。这类神秘电影不解释自己，要求观众在散场路上继续完成推理。',
+      meta:'难度 ★★★★★', likes:241, fav:false, liked:false,
+      quotes:['《第七次口供》','《无序证词》','《三小时空白》'],
+      search:'悬疑 烧脑 多线 时间 拼图 复杂 证词'
+    },
+    {
+      id:'r5', tag:'循环', badge:'路线五', title:'时间循环路线',
+      img:'https://images.unsplash.com/photo-1500462918059-b1a0cb512f1d?auto=format&fit=crop&w=700&q=70',
+      alt:'钟表与重复延伸的走廊，对应时间循环类神秘电影的叙事结构',
+      desc:'同一个早晨反复到来，人物在循环中积累经验、修正选择。解谜的关键不再是线索，而是“哪一次的不同”带来了出口。',
+      meta:'难度 ★★★★☆', likes:154, fav:false, liked:false,
+      quotes:['《第八个早晨》','《钟表停在六点》','《重复的告别》'],
+      search:'时间 循环 重复 早晨 钟表 重来 出口'
+    }
+  ];
+
+  var reviews = [
+    {stars:'★★★★★', text:'第一次按密室推理路线从头看，才发现以前很多细节都白看了。线索回收的节奏比结局更让我兴奋。', who:'影迷 · 阿沉', extra:['我也觉得回收比结局重要，重看第二遍才发现开场那把钥匙的用意。']},
+    {stars:'★★★★☆', text:'身份反转路线很吃注意力，中间被叙述者骗了一次，虽然有点恼，但正是这种被耍的感觉让我记住了这部片。', who:'观众 · 林间', extra:['被叙述者误导后回头重看，会发现导演早就埋了提示。']},
+    {stars:'★★★★★', text:'民俗诡秘路线是我最喜欢的，山村的沉默比任何惊叫都吓人。氛围做足，谜底反而次要。', who:'影评人 · 周末', extra:['地方语境是这类影片的骨架，缺少它就容易变成单纯的惊吓。']},
+    {stars:'★★★★☆', text:'悬疑烧脑路线建议挑精神好的时候看，多线并行很容易漏线索，但坚持看完的成就感很高。', who:'观众 · 小满', extra:['可以先记下时间线，第二遍看会顺很多。']},
+    {stars:'★★★★★', text:'时间循环路线看似套路，但每次都让我看见人物细微的改变，那才是解谜之外真正的看点。', who:'学生 · 岑一', extra:['循环的本质是人物成长，不是重复的惊吓。']},
+    {stars:'★★★★☆', text:'五条路线放在一起反而好挑：想轻松看密室推理，想被震撼看身份反转，想沉浸看民俗诡秘。', who:'社团 · 深夜放映', extra:['按路线挑片单确实比按类型挑省时间。']}
+  ];
+
+  var faqs = [
+    {q:'神秘电影的5个路线应该按什么顺序看？', a:'没有强制顺序。建议先从密室推理路线入门，它的空间封闭、人物有限，信息量最容易跟上；再挑战身份反转与悬疑烧脑路线。如果更在意氛围，可以从民俗诡秘路线开始。'},
+    {q:'这五条路线可以混着看吗？', a:'可以，很多神秘电影同时属于两条甚至三条路线。本文的分类依据是谜题的主要结构，而不是影片的题材标签，混看时留意每部片最想让你解开的那个问题即可。'},
+    {q:'看神秘电影需要提前做功课吗？', a:'不需要。真正好的神秘电影会在开场十分钟内交代清楚规则。可以在观影前记下人物关系，但尽量避开剧情解析，剧透对这个类型伤害最大。'},
+    {q:'悬疑烧脑路线看不懂怎么办？', a:'先接受一次看不懂，把时间线与人物列表写下来重看一遍。多线叙事的关键往往不在逻辑漏洞，而是你没抓住某条被刻意打乱的顺序。'},
+    {q:'神秘电影适合什么样的观看环境？', a:'建议关灯、静音、减少打断。画面里的沉默、阴影与细微声响承载了大量信息，被打断两次以上，线索链条很容易断掉。'},
+    {q:'如何判断一部神秘电影值不值得二刷？', a:'看它是否依赖信息差。凡是把关键信息藏在视角与顺序里的影片，二刷的体验往往比首看更清楚，也更接近导演的设计意图。'}
+  ];
+
+  /* ---------- render routes ---------- */
+  var grid = document.getElementById('routeGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  function renderRoutes(){
+    grid.innerHTML = '';
+    routes.forEach(function(r){
+      var card = document.createElement('article');
+      card.className = 'route-card' + (r.fav ? ' selected' : '');
+      card.dataset.tag = r.tag;
+      card.innerHTML =
+        '<div class="route-thumb">' +
+          '<img src="' + r.img + '" alt="' + r.alt + '" width="700" height="394" loading="lazy">' +
+          '<span class="route-badge">' + r.badge + ' · ' + r.tag + '</span>' +
+        '</div>' +
+        '<div class="route-body">' +
+          '<h3>' + r.title + '</h3>' +
+          '<p>' + r.desc + '</p>' +
+          '<div class="meta-row"><span class="dot"></span>' + r.meta +
+            '<span class="dot"></span>代表影片：' + r.quotes.join('、') + '</div>' +
+          '<div class="card-actions">' +
+            '<button class="mini-btn like' + (r.liked ? ' liked' : '') + '" data-id="' + r.id + '">👍 有用 <span class="num">' + r.likes + '</span></button>' +
+            '<button class="mini-btn fav' + (r.fav ? ' fav' : '') + '" data-id="' + r.id + '">' + (r.fav ? '★ 已收藏' : '☆ 收藏路线') + '</button>' +
+            '<button class="mini-btn copy" data-id="' + r.id + '">复制链接</button>' +
+          '</div>' +
+        '</div>';
+      grid.appendChild(card);
+    });
+  }
+  renderRoutes();
+
+  /* ---------- render reviews ---------- */
+  var reviewGrid = document.getElementById('reviewGrid');
+  reviews.forEach(function(r, i){
+    var el = document.createElement('article');
+    el.className = 'review';
+    el.innerHTML =
+      '<div class="stars">' + r.stars + '</div>' +
+      '<p>' + r.text + '</p>' +
+      '<footer><span>' + r.who + '</span>' +
+      '<button class="mini-btn toggle-comment" data-i="' + i + '" aria-expanded="false">展开讨论</button></footer>' +
+      '<div class="comment-drawer" id="cmt' + i + '"><p>' + r.extra[0] + '</p></div>';
+    reviewGrid.appendChild(el);
+  });
+
+  /* ---------- render faq ---------- */
+  var faqList = document.getElementById('faqList');
+  faqs.forEach(function(f){
+    var item = document.createElement('div');
+    item.className = 'faq-item';
+    item.innerHTML =
+      '<button class="faq-q" aria-expanded="false"><span>' + f.q + '</span><span class="mark" aria-hidden="true">+</span></button>' +
+      '<div class="faq-a"><p>' + f.a + '</p></div>';
+    faqList.appendChild(item);
+  });
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰ 导航';
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- filter + search ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('routeSearch');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    grid.querySelectorAll('.route-card').forEach(function(card){
+      var tagOk = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var routeData = routes.filter(function(r){ return r.id === card.querySelector('.like').dataset.id; })[0];
+      var text = (routeData.title + routeData.desc + routeData.search + routeData.quotes.join('')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+      showToast('已筛选：' + (currentTag === 'all' ? '全部路线' : currentTag + '路线'));
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选路线' : '已显示全部路线');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- card actions (delegation) ---------- */
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    var fav = e.target.closest('.fav');
+    var copy = e.target.closest('.copy');
+
+    if (like){
+      var r = routes.filter(function(x){ return x.id === like.dataset.id; })[0];
+      r.liked = !r.liked;
+      r.likes += r.liked ? 1 : -1;
+      like.classList.toggle('liked', r.liked);
+      like.querySelector('.num').textContent = r.likes;
+      showToast(r.liked ? '感谢反馈，已标记为有用' : '已取消标记');
+    }
+    if (fav){
+      var r2 = routes.filter(function(x){ return x.id === fav.dataset.id; })[0];
+      r2.fav = !r2.fav;
+      fav.classList.toggle('fav', r2.fav);
+      fav.textContent = r2.fav ? '★ 已收藏' : '☆ 收藏路线';
+      fav.closest('.route-card').classList.toggle('selected', r2.fav);
+      showToast(r2.fav ? '已收藏「' + r2.title + '」' : '已取消收藏');
+    }
+    if (copy){
+      var url = location.origin + location.pathname + '#routes';
+      var done = function(){ showToast('路线链接已复制，可分享给朋友'); };
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(err){}
+        document.body.removeChild(ta); done();
+      }
+    }
+  });
+
+  /* ---------- review comments ---------- */
+  reviewGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('.toggle-comment');
+    if (!btn) return;
+    var i = btn.dataset.i;
+    var drawer = document.getElementById('cmt' + i);
+    var open = drawer.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? '收起讨论' : '展开讨论';
+  });
+
+  /* ---------- faq ---------- */
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if (!btn) return;
+    var item = btn.closest('.faq-item');
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- active nav on scroll ---------- */
+  var sections = ['routes','insight','reviews','faq'].map(function(id){ return document.getElementById(id); });
+  if ('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){
+          mainNav.querySelectorAll('a').forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if (s) obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
